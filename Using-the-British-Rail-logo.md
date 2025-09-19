@@ -1,0 +1,1 @@
+To use the decoration object block (requires NTE for MTR <4.0), right-click it with a brush, and select "British Rail logo".
