@@ -1,24 +1,13 @@
 _Last updated for version 3.0_
 
 ## Board Placement
-All departure boards MUST be displayed using a PIDS projector (requires Joban Client Mod >2.0.0). Each departure board has two parts, A and B - both must be used in conjunction for the board to display correctly.
+All departure boards MUST be displayed using a PIDS projector (requires Joban Client Mod >2.0.0). Place a projector, and set the PIDS preset to type 1 or 2.
 
-<img width="1024" height="626" src="https://github.com/user-attachments/assets/73d6d239-6fca-4d0c-a989-23f2e37f9871" />
+## Station Naming
+In order to have station names fit comfortably on the display boards, I recommend shortening longer station names (e.g. Birmingham New Street becomes Birmingham New St or Bham New St, depending on the requirements of the board used). Secondly, although the boards can replace accented and Cryllic letters (in order to match the style of the real-life boards), the translation is imperfect. Therefore, it is recommended to use English-language station names wherever possible.
 
-Place 2 PIDS projectors, one above the other.
-
-<img width="1024" height="626" src="https://github.com/user-attachments/assets/26f4cf18-aeca-43dc-b2ea-2063cd703ba2" />
-
-Set the top one to part A of the board
-
-<img width="1024" height="626" src="https://github.com/user-attachments/assets/7f6bba75-11fe-43f1-81ba-a43dfc4704a0" />
-
-Set the bottom to part B of the board
-
-## Route/Station Naming
-In order to have station names fit comfortably on the display boards, I recommend shortening longer station names (e.g. Birmingham New Street becomes Birmingham New St or Bham New St, depending on the requirements of the board used).
-
-Secondly, some boards display the train operating company (TOC) that runs the train. By default, the panels show Minecraft Transit Rail, but this can be changed to anything else by the user! (I still recommend shortening longer names, otherwise they will be shrunk) To define what TOC should be displayed on a specific route, edit the route name and add the TOC name in square brackets as shown.
+## Route Naming
+Some boards display the train operating company (TOC) that runs the train. By default, the panels show Minecraft Transit Rail, but this can be changed to anything else by the user! (I still recommend shortening longer names, otherwise they will be shrunk) To define what TOC should be displayed on a specific route, edit the route name and add the TOC name in square brackets as shown.
 
 <img width="1024" height="626" alt="image" src="https://github.com/user-attachments/assets/ed0fc3ca-36e7-4f77-813f-df3201c35490" />
 
